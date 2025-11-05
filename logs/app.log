@@ -1,0 +1,74 @@
+2025-11-05 12:26:34,238 INFO: Restored model weights: w1(mean=0.00018,std=0.95725,shape=(4096, 512)) w2(mean=0.01273,std=0.96733,shape=(512, 32)) w3(mean=-0.16050,std=1.00230,shape=(32, 1))
+2025-11-05 12:26:45,966 INFO: Selected video: WhatsApp Video 2025-11-05 at 12.17.10_d727e20a (fps=30.303030303030305)
+2025-11-05 12:26:45,980 INFO: No anomalies detected for WhatsApp Video 2025-11-05 at 12.17.10_d727e20a. Consider lowering AD_THRESHOLD (current=0.300).
+2025-11-05 12:31:41,276 INFO: Restored model weights: w1(mean=0.00018,std=0.95725,shape=(4096, 512)) w2(mean=0.01273,std=0.96733,shape=(512, 32)) w3(mean=-0.16050,std=1.00230,shape=(32, 1))
+2025-11-05 12:31:55,826 INFO: Selected video: WhatsApp Video 2025-11-05 at 12.17.10_d727e20a (fps=30.303030303030305)
+2025-11-05 12:31:55,847 INFO: No anomalies detected for WhatsApp Video 2025-11-05 at 12.17.10_d727e20a. Consider lowering AD_THRESHOLD (current=0.100).
+2025-11-05 12:32:49,210 INFO: Restored model weights: w1(mean=0.00018,std=0.95725,shape=(4096, 512)) w2(mean=0.01273,std=0.96733,shape=(512, 32)) w3(mean=-0.16050,std=1.00230,shape=(32, 1))
+2025-11-05 12:32:57,562 INFO: Selected video: WhatsApp Video 2025-11-05 at 12.17.10_d727e20a (fps=30.303030303030305)
+2025-11-05 12:32:57,580 INFO: No anomalies detected for WhatsApp Video 2025-11-05 at 12.17.10_d727e20a. Consider lowering AD_THRESHOLD (current=0.100).
+2025-11-05 12:38:47,221 INFO: Restored model weights: w1(mean=0.00018,std=0.95725,shape=(4096, 512)) w2(mean=0.01273,std=0.96733,shape=(512, 32)) w3(mean=-0.16050,std=1.00230,shape=(32, 1))
+2025-11-05 12:38:57,260 INFO: Selected video: WhatsApp Video 2025-11-05 at 12.17.10_d727e20a (fps=30.303030303030305)
+2025-11-05 12:38:57,260 INFO: Detect start: input_video=C:/Users/KIIT/Downloads/WhatsApp Video 2025-11-05 at 12.17.10_d727e20a.mp4 video_name=WhatsApp Video 2025-11-05 at 12.17.10_d727e20a
+2025-11-05 12:38:57,275 ERROR: Features list not found: C:\Users\KIIT\Desktop\codeia\aiLab\Anomaly-Detection-in-Video-CCTV-Surveillance-\data\features.txt
+2025-11-05 12:38:57,276 ERROR: No features found for video=WhatsApp Video 2025-11-05 at 12.17.10_d727e20a. Expected entries in C:\Users\KIIT\Desktop\codeia\aiLab\Anomaly-Detection-in-Video-CCTV-Surveillance-\data/features.txt
+2025-11-05 12:38:57,278 INFO: No anomalies detected for WhatsApp Video 2025-11-05 at 12.17.10_d727e20a. Consider lowering AD_THRESHOLD (current=0.100).
+2025-11-05 12:52:42,973 INFO: Restored model weights: w1(mean=0.00018,std=0.95725,shape=(4096, 512)) w2(mean=0.01273,std=0.96733,shape=(512, 32)) w3(mean=-0.16050,std=1.00230,shape=(32, 1))
+2025-11-05 12:52:54,171 INFO: Selected video: WhatsApp Video 2025-11-05 at 12.17.10_d727e20a (fps=30.303030303030305)
+2025-11-05 12:52:54,171 INFO: Detect start: input_video=C:/Users/KIIT/Downloads/WhatsApp Video 2025-11-05 at 12.17.10_d727e20a.mp4 video_name=WhatsApp Video 2025-11-05 at 12.17.10_d727e20a
+2025-11-05 12:52:54,185 INFO: Video stats: frame_count=1453 fps=30.00 start_frames=90
+2025-11-05 12:52:54,185 ERROR: Features list not found: C:\Users\KIIT\Desktop\codeia\aiLab\Anomaly-Detection-in-Video-CCTV-Surveillance-\data\features.txt
+2025-11-05 12:52:54,186 WARNING: No ML features found; using fallback motion-based scoring for WhatsApp Video 2025-11-05 at 12.17.10_d727e20a
+2025-11-05 12:52:56,617 INFO: Model output stats for WhatsApp Video 2025-11-05 at 12.17.10_d727e20a: len=90 min=0.0000 max=1.0000 mean=0.1908 thr=0.100
+2025-11-05 12:52:56,618 DEBUG: Scores: [0.8512,0.3721,0.3037,0.2538,0.2293,0.3624,0.1995,0.2148,0.2003,0.1397,
+ 0.1618,0.1634,0.1268,0.159 ,0.1424,0.1314,0.1469,0.1211,0.1421,0.1656,
+ 0.2081,0.2973,0.3783,0.3755,0.3041,0.3797,0.3571,0.312 ,0.2519,0.2768,
+ 0.2352,0.3335,0.2828,0.2782,0.2652,0.1676,0.1056,0.1139,0.1337,0.1301,
+ 0.1428,0.2097,0.142 ,0.1391,0.2552,0.2177,0.2572,0.2774,0.1243,0.0676,
+ 0.0501,0.0525,0.0555,0.0273,0.2777,0.2633,0.2441,0.0604,0.0059,0.0599,
+ 0.039 ,0.0648,0.0594,0.0458,0.    ,0.0159,0.0376,0.0712,0.0476,0.0505,
+ 0.0828,0.1016,0.0476,0.0962,0.1326,0.1383,0.1285,0.1033,0.0967,0.1024,
+ 1.    ,0.9849,0.3811,0.1045,0.0555,0.0754,0.1334,0.0761,0.1055,0.0921]
+2025-11-05 12:52:56,619 INFO: Saved per-index predictions to .\logs\predictions_WhatsApp Video 2025-11-05 at 12.17.10_d727e20a.csv
+2025-11-05 12:52:56,619 INFO: Predicted indices: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 54, 55, 56, 71, 74, 75, 76, 77, 79, 80, 81, 82, 83, 86, 88]
+2025-11-05 12:52:56,620 INFO: Generated 7 anomalous segment(s) for WhatsApp Video 2025-11-05 at 12.17.10_d727e20a: 16-784 (frames), ~0.53s-25.87s; 864-912 (frames), ~28.51s-30.1s; 1136-1152 (frames), ~37.49s-38.02s; 1184-1248 (frames), ~39.07s-41.18s; 1264-1344 (frames), ~41.71s-44.35s; 1376-1392 (frames), ~45.41s-45.94s; 1408-1424 (frames), ~46.46s-46.99s
+2025-11-05 12:58:33,354 INFO: Restored model weights: w1(mean=0.00018,std=0.95725,shape=(4096, 512)) w2(mean=0.01273,std=0.96733,shape=(512, 32)) w3(mean=-0.16050,std=1.00230,shape=(32, 1))
+2025-11-05 12:58:38,453 INFO: Selected video: WhatsApp Video 2025-11-05 at 12.17.10_d727e20a (fps=30.303030303030305)
+2025-11-05 12:58:38,454 INFO: Detect start: input_video=C:/Users/KIIT/Downloads/WhatsApp Video 2025-11-05 at 12.17.10_d727e20a.mp4 video_name=WhatsApp Video 2025-11-05 at 12.17.10_d727e20a
+2025-11-05 12:58:38,467 INFO: Video stats: frame_count=1453 fps=30.00 start_frames=90
+2025-11-05 12:58:38,468 ERROR: Features list not found: C:\Users\KIIT\Desktop\codeia\aiLab\Anomaly-Detection-in-Video-CCTV-Surveillance-\data\features.txt
+2025-11-05 12:58:38,468 WARNING: No ML features found; using fallback motion-based scoring for WhatsApp Video 2025-11-05 at 12.17.10_d727e20a
+2025-11-05 12:58:40,657 INFO: Model output stats for WhatsApp Video 2025-11-05 at 12.17.10_d727e20a: len=90 min=0.0000 max=1.0000 mean=0.1908 thr=0.100
+2025-11-05 12:58:40,658 DEBUG: Scores: [0.8512,0.3721,0.3037,0.2538,0.2293,0.3624,0.1995,0.2148,0.2003,0.1397,
+ 0.1618,0.1634,0.1268,0.159 ,0.1424,0.1314,0.1469,0.1211,0.1421,0.1656,
+ 0.2081,0.2973,0.3783,0.3755,0.3041,0.3797,0.3571,0.312 ,0.2519,0.2768,
+ 0.2352,0.3335,0.2828,0.2782,0.2652,0.1676,0.1056,0.1139,0.1337,0.1301,
+ 0.1428,0.2097,0.142 ,0.1391,0.2552,0.2177,0.2572,0.2774,0.1243,0.0676,
+ 0.0501,0.0525,0.0555,0.0273,0.2777,0.2633,0.2441,0.0604,0.0059,0.0599,
+ 0.039 ,0.0648,0.0594,0.0458,0.    ,0.0159,0.0376,0.0712,0.0476,0.0505,
+ 0.0828,0.1016,0.0476,0.0962,0.1326,0.1383,0.1285,0.1033,0.0967,0.1024,
+ 1.    ,0.9849,0.3811,0.1045,0.0555,0.0754,0.1334,0.0761,0.1055,0.0921]
+2025-11-05 12:58:40,659 INFO: Saved per-index predictions to .\logs\predictions_WhatsApp Video 2025-11-05 at 12.17.10_d727e20a.csv
+2025-11-05 12:58:40,659 INFO: Predicted indices: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 54, 55, 56, 71, 74, 75, 76, 77, 79, 80, 81, 82, 83, 86, 88]
+2025-11-05 12:58:40,659 INFO: Generated 7 anomalous segment(s) for WhatsApp Video 2025-11-05 at 12.17.10_d727e20a: 16-784 (frames), ~0.53s-25.87s; 864-912 (frames), ~28.51s-30.1s; 1136-1152 (frames), ~37.49s-38.02s; 1184-1248 (frames), ~39.07s-41.18s; 1264-1344 (frames), ~41.71s-44.35s; 1376-1392 (frames), ~45.41s-45.94s; 1408-1424 (frames), ~46.46s-46.99s
+2025-11-05 12:58:51,705 INFO: Anomalies found at frames: [16, 32, 48, 64, 80, 96, 112, 128, 144, 160, 176, 192, 208, 224, 240, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512, 528, 544, 560, 576, 592, 608, 624, 640, 656, 672, 688, 704, 720, 736, 736, 752, 768, 864, 880, 896, 1136, 1184, 1200, 1216, 1232, 1264, 1280, 1296, 1312, 1328, 1376, 1408]
+2025-11-05 13:01:43,160 INFO: Restored model weights: w1(mean=0.00018,std=0.95725,shape=(4096, 512)) w2(mean=0.01273,std=0.96733,shape=(512, 32)) w3(mean=-0.16050,std=1.00230,shape=(32, 1))
+2025-11-05 13:01:51,037 INFO: Selected video: WhatsApp Video 2025-11-05 at 12.17.10_549c2489 (fps=20.0)
+2025-11-05 13:01:51,043 INFO: Detect start: input_video=C:/Users/KIIT/Downloads/WhatsApp Video 2025-11-05 at 12.17.10_549c2489.mp4 video_name=WhatsApp Video 2025-11-05 at 12.17.10_549c2489
+2025-11-05 13:01:51,073 INFO: Video stats: frame_count=1240 fps=20.00 start_frames=77
+2025-11-05 13:01:51,073 ERROR: Features list not found: C:\Users\KIIT\Desktop\codeia\aiLab\Anomaly-Detection-in-Video-CCTV-Surveillance-\data\features.txt
+2025-11-05 13:01:51,074 WARNING: No ML features found; using fallback motion-based scoring for WhatsApp Video 2025-11-05 at 12.17.10_549c2489
+2025-11-05 13:01:57,404 INFO: Model output stats for WhatsApp Video 2025-11-05 at 12.17.10_549c2489: len=77 min=0.0387 max=0.9219 mean=0.3147 thr=0.300
+2025-11-05 13:01:57,405 DEBUG: Scores: [0.1909,0.2503,0.1895,0.1821,0.1717,0.1862,0.1411,0.126 ,0.1159,0.0881,
+ 0.0542,0.0468,0.1145,0.2488,0.3383,0.4119,0.3943,0.416 ,0.4268,0.4271,
+ 0.4177,0.3922,0.5688,0.7539,0.7583,0.5474,0.3057,0.2792,0.3766,0.3947,
+ 0.3471,0.2209,0.1866,0.2174,0.2295,0.2503,0.243 ,0.3145,0.3874,0.4215,
+ 0.3913,0.3167,0.326 ,0.3385,0.3162,0.263 ,0.2696,0.3891,0.502 ,0.4004,
+ 0.224 ,0.0492,0.0595,0.1216,0.1296,0.1343,0.0832,0.0772,0.1165,0.1465,
+ 0.1853,0.1926,0.2812,0.4102,0.5922,0.7242,0.8707,0.9219,0.8615,0.6487,
+ 0.4735,0.3858,0.3181,0.2595,0.1525,0.1247,0.0387]
+2025-11-05 13:01:57,407 INFO: Saved per-index predictions to .\logs\predictions_WhatsApp Video 2025-11-05 at 12.17.10_549c2489.csv
+2025-11-05 13:01:57,408 INFO: Fallback thresholding: percentile=0.90 thr=0.5782
+2025-11-05 13:01:57,408 INFO: Predicted indices: [23, 24, 64, 65, 66, 67, 68, 69]
+2025-11-05 13:01:57,408 INFO: Generated 2 anomalous segment(s) for WhatsApp Video 2025-11-05 at 12.17.10_549c2489: 384-416 (frames), ~19.2s-20.8s; 1024-1120 (frames), ~51.2s-56.0s
+2025-11-05 13:02:00,031 INFO: Anomalies found at frames: [384, 400, 1024, 1040, 1056, 1072, 1088, 1104]
